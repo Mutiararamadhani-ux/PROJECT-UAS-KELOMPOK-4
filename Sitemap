@@ -1,0 +1,68 @@
+# Sitemap — ReEvent
+
+Kelompok 4 MICE 3C · PROJECT-UAS-KELOMPOK-4
+Disusun berdasarkan Requirement Analysis dan wireframe Figma (ReEvent — Wireframes).
+
+## Peta Struktur Proyek
+
+```
+reevent/
+├── index.html              → Home
+├── explore.html            → Explore Materials (katalog)
+├── detail.html             → Detail Material
+├── list-material.html      → Formulir penawaran material
+├── manage.html             → Kelola daftar material
+├── how-it-works.html       → Alur penggunaan website
+├── about.html              → Tentang ReEvent & SDG 12
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── data/
+│   └── materials.js
+└── assets/
+    ├── images/
+    └── icons/
+```
+
+## Hierarki Navigasi
+
+```
+Home (index.html)
+├── Explore Materials (explore.html)
+│   ├── Search & Category Filter
+│   └── Detail Material (detail.html)
+│       ├── Spesifikasi & kondisi
+│       └── Contact Owner (di luar website)
+├── List Materials (list-material.html)
+│   └── Manage Listings (manage.html)
+├── How It Works (how-it-works.html)
+└── About Us (about.html)
+```
+
+## Detail Halaman (sesuai wireframe)
+
+| Halaman | File | Isi utama | Link keluar |
+| --- | --- | --- | --- |
+| Home | `index.html` | Hero & tagline, tiga model (Rent/Free/Reuse), 6 kategori, featured materials, CTA | Explore Materials, How It Works, List an Item |
+| Explore Materials | `explore.html` | Search bar, filter kategori & model, chip filter, grid 8 kartu, pagination | Detail Material |
+| Detail Material | `detail.html` | Breadcrumb, galeri gambar, deskripsi, spesifikasi, status verifikasi, tombol Contact Owner & Save | Contact Owner, Detail serupa |
+| List Materials | `list-material.html` | Formulir nama, kategori, kondisi, model, deskripsi, lokasi, kontak + tips & preview | Manage Listings |
+| Manage Listings | `manage.html` | Ringkasan status, tabel material, toggle tersedia/tidak, catatan batas prototipe | Edit / Hapus |
+| How It Works | `how-it-works.html` | 4 langkah penggunaan, alur pencari & pemilik | Explore Materials, List Materials |
+| About Us | `about.html` | Our story, misi, kartu SDG 12 target 12.5, target pengguna, anggota kelompok | Explore Materials |
+
+## Alur Pengguna
+
+**Pencari material**
+Home → Explore Materials → cari/filter → Detail Material → Contact Owner → kesepakatan di luar website.
+
+**Pemilik material**
+Home → List Materials → isi formulir → konfirmasi → Manage Listings → ubah status.
+
+## Catatan Implementasi
+
+- Header dan footer digunakan bersama di seluruh halaman desktop.
+- Versi mobile memakai header dengan menu hamburger dan bottom navigation: Home, Explore, List, About.
+- Katalog memakai **contoh data statis** pada `data/materials.js`. Belum diperlukan pemilik sungguhan atau backend pada tahap prototipe; pengajuan material disimpan sementara dengan `localStorage`.
+- Nama kategori dan istilah Rent / Free / Reuse harus konsisten di semua halaman.
