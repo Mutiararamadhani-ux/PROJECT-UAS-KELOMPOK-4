@@ -527,3 +527,4 @@ button, input, select, textarea { font: inherit; }
   }
   .bottom-nav a { flex: 1; display: grid; place-items: center; font-size: 10px; color: var(--muted); }
 }
+
