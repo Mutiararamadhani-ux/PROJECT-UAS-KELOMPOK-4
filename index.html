@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ReEvent — Reuse Today, Create Tomorrow</title>
+  <title>ReEvent, Reuse Today Create Tomorrow</title>
   <meta name="description" content="ReEvent mempertemukan pemilik perlengkapan acara yang masih layak pakai dengan penyelenggara acara yang membutuhkannya.">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,11 +20,19 @@
         </span>
       </a>
 
-      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="main-nav">
-        <span></span><span></span><span></span>
-      </button>
+      <details class="mobile-menu">
+        <summary aria-label="Buka menu">Menu</summary>
+        <nav aria-label="Navigasi mobile">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore Materials</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="about.html">About Us</a>
+          <a href="manage.html">Manage</a>
+          <a href="list-material.html">List an Item</a>
+        </nav>
+      </details>
 
-      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+      <nav class="main-nav" aria-label="Navigasi utama">
         <a href="index.html" aria-current="page">Home</a>
         <a href="explore.html">Explore Materials</a>
         <a href="how-it-works.html">How It Works</a>
@@ -37,7 +45,6 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">SUSTAINABLE EVENT MARKETPLACE</p>
@@ -55,7 +62,6 @@
       </div>
     </section>
 
-    <!-- MODEL PEMANFAATAN -->
     <section class="section container" aria-labelledby="models-title">
       <div class="section-head">
         <h2 id="models-title">Three ways to reuse</h2>
@@ -80,7 +86,6 @@
       </div>
     </section>
 
-    <!-- KATEGORI -->
     <section class="section container" aria-labelledby="categories-title">
       <div class="section-head">
         <h2 id="categories-title">Browse by category</h2>
@@ -96,13 +101,40 @@
       </ul>
     </section>
 
-    <!-- FEATURED MATERIALS -->
     <section class="section container" aria-labelledby="featured-title">
       <div class="section-head">
         <h2 id="featured-title">Featured materials</h2>
         <p>Contoh material yang tersedia di katalog ReEvent.</p>
       </div>
-      <div class="grid grid-3" id="featured-materials"></div>
+      <div class="grid grid-3">
+        <article class="material-card">
+          <div class="image-placeholder" role="img" aria-label="Foto Backdrop 3x4 m"><span>MATERIAL PHOTO</span></div>
+          <div class="material-card-body">
+            <h3>Backdrop 3x4 m</h3>
+            <p class="meta">Backdrop &amp; Signage · Jakarta Selatan</p>
+            <p><span class="pill">Rent</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="material-card">
+          <div class="image-placeholder" role="img" aria-label="Foto Booth Display"><span>MATERIAL PHOTO</span></div>
+          <div class="material-card-body">
+            <h3>Booth Display</h3>
+            <p class="meta">Booth &amp; Display · Bandung</p>
+            <p><span class="pill">Reuse</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="material-card">
+          <div class="image-placeholder" role="img" aria-label="Foto Meja dan Kursi Set"><span>MATERIAL PHOTO</span></div>
+          <div class="material-card-body">
+            <h3>Meja &amp; Kursi Set</h3>
+            <p class="meta">Furniture · Depok</p>
+            <p><span class="pill">Free</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+      </div>
       <p class="section-foot"><a class="link" href="explore.html">Lihat semua material →</a></p>
     </section>
   </main>
@@ -118,7 +150,7 @@
       <div>
         <h3>Explore</h3>
         <a href="explore.html">Categories</a>
-        <a href="explore.html">Rent / Free / Reuse</a>
+        <a href="explore.html">Rent Free Reuse</a>
       </div>
       <div>
         <h3>For Owners</h3>
@@ -133,7 +165,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>&copy; 2026 ReEvent · Kelompok 4 MICE 3C</p>
+      <p>&copy; 2026 ReEvent, Kelompok 4 MICE 3C</p>
       <p>Give Event Materials a Second Life.</p>
     </div>
   </footer>
@@ -144,8 +176,5 @@
     <a href="list-material.html">List</a>
     <a href="about.html">About</a>
   </nav>
-
-  <script src="data/materials.js"></script>
-  <script src="js/main.js"></script>
 </body>
 </html>

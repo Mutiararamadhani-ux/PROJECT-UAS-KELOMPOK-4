@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List Materials, ReEvent</title>
+  <meta name="description" content="Formulir penawaran perlengkapan acara di ReEvent.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text"><strong>ReEvent</strong><small>REUSE TODAY, CREATE TOMORROW</small></span>
+      </a>
+      <details class="mobile-menu">
+        <summary aria-label="Buka menu">Menu</summary>
+        <nav aria-label="Navigasi mobile">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore Materials</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="about.html">About Us</a>
+          <a href="manage.html">Manage</a>
+          <a href="list-material.html">List an Item</a>
+        </nav>
+      </details>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Materials</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="about.html">About Us</a>
+        <a href="manage.html">Manage</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="list-material.html">List an Item</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-head">
+      <h1>List Your Material</h1>
+      <p>Tawarkan perlengkapan event yang tidak terpakai kepada penyelenggara lain.</p>
+    </div>
+
+    <div class="container form-layout">
+      <form class="form-card" action="mailto:owner@reevent.id" method="post" enctype="text/plain">
+        <h2>Informasi material</h2>
+        <div class="form-row">
+          <div class="field">
+            <label for="nama">Nama material</label>
+            <input id="nama" name="Nama material" type="text" placeholder="Contoh Backdrop 3x4 m" required>
+          </div>
+          <div class="field">
+            <label for="kategori">Kategori</label>
+            <select id="kategori" name="Kategori" required>
+              <option value="">Pilih kategori</option>
+              <option>Backdrop &amp; Signage</option>
+              <option>Booth &amp; Display</option>
+              <option>Furniture</option>
+              <option>Decoration</option>
+              <option>Technical Equipment</option>
+              <option>Event Supplies</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="kondisi">Kondisi</label>
+            <select id="kondisi" name="Kondisi" required>
+              <option value="">Pilih kondisi</option>
+              <option>Baik</option>
+              <option>Cukup</option>
+              <option>Perlu perbaikan</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lokasi">Lokasi</label>
+            <input id="lokasi" name="Lokasi" type="text" placeholder="Contoh Jakarta Selatan" required>
+          </div>
+        </div>
+
+        <fieldset style="border:0;padding:0;margin:0 0 16px">
+          <legend style="font-size:11px;font-weight:600;margin-bottom:8px">Model pemanfaatan</legend>
+          <div class="radios">
+            <label><input type="radio" name="Model" value="Rent" required> Rent</label>
+            <label><input type="radio" name="Model" value="Free"> Free</label>
+            <label><input type="radio" name="Model" value="Reuse"> Reuse</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="deskripsi">Deskripsi</label>
+          <textarea id="deskripsi" name="Deskripsi" placeholder="Jelaskan kondisi, ukuran, dan informasi penting lainnya" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="pemilik">Nama pemilik</label>
+            <input id="pemilik" name="Nama pemilik" type="text" placeholder="Nama Anda" required>
+          </div>
+          <div class="field">
+            <label for="email">Email kontak</label>
+            <input id="email" name="Email" type="email" placeholder="nama@email.com" required>
+          </div>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" checked readonly>
+          <span>Formulir prototipe membuka aplikasi email untuk mengirim data. Tidak ada transaksi atau pembayaran yang diproses di website.</span>
+        </label>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Submit Material</button>
+          <a class="btn btn-outline" href="index.html">Batal</a>
+        </div>
+      </form>
+
+      <aside>
+        <div class="side-card">
+          <h2>Tips listing yang baik</h2>
+          <ul>
+            <li>Gunakan foto yang jelas dan terang.</li>
+            <li>Cantumkan ukuran serta kondisi barang.</li>
+            <li>Pilih model pemanfaatan yang tepat.</li>
+            <li>Isi kontak agar pemilik mudah dihubungi.</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h2>Preview tampilan katalog</h2>
+          <div class="image-placeholder" style="min-height:140px"><span>MATERIAL PHOTO</span></div>
+          <p style="font-size:12px;font-weight:600;margin:14px 0 4px">Nama material</p>
+          <p style="font-size:10px;color:var(--muted);margin:0 0 10px">Kategori · Kondisi</p>
+          <span class="pill">Rent</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>About ReEvent</h3><a href="about.html">Our story</a><a href="about.html">The team</a><a href="about.html">SDG 12</a></div>
+      <div><h3>Explore</h3><a href="explore.html">Categories</a><a href="explore.html">Rent Free Reuse</a></div>
+      <div><h3>For Owners</h3><a href="list-material.html">List material</a><a href="manage.html">Manage listings</a></div>
+      <div><h3>Get in touch</h3><a href="mailto:hello@reevent.id">hello@reevent.id</a><span>Instagram</span><span>LinkedIn</span></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 ReEvent, Kelompok 4 MICE 3C</p><p>Give Event Materials a Second Life.</p></div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Navigasi bawah mobile">
+    <a href="index.html">Home</a><a href="explore.html">Explore</a><a href="list-material.html">List</a><a href="about.html">About</a>
+  </nav>
+</body>
+</html>
