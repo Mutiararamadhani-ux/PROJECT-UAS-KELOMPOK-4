@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage Listings | ReEvent</title>
+  <meta name="description" content="Kelola status material yang sudah Anda tawarkan di ReEvent.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">R</span> ReEvent</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="list-material.html" aria-current="page">List</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="konten" class="container">
+    <h1>Manage Listings</h1>
+    <p class="lead">Kelola material yang telah Anda ajukan.</p>
+
+    <ul class="stats" aria-label="Ringkasan listing">
+      <li><span class="stat-label">Total</span><strong class="stat-num">12</strong></li>
+      <li><span class="stat-label">Tersedia</span><strong class="stat-num">8</strong></li>
+      <li><span class="stat-label">Nonaktif</span><strong class="stat-num">4</strong></li>
+    </ul>
+
+    <h2>Daftar material</h2>
+
+    <ul class="listing">
+      <li class="listing-item">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="listing-info">
+          <h3>Backdrop 3x4 m</h3>
+          <p class="status"><span class="s-on">Tersedia</span><span class="s-off">Tidak tersedia</span></p>
+          <p class="row-actions"><a href="list-material.html">Edit</a> <button type="button" class="link-btn">Hapus</button></p>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="sw1" checked>
+          <label for="sw1"><span class="sr-only">Status Backdrop 3x4 m tersedia</span></label>
+        </div>
+      </li>
+
+      <li class="listing-item">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="listing-info">
+          <h3>Booth Display</h3>
+          <p class="status"><span class="s-on">Tersedia</span><span class="s-off">Tidak tersedia</span></p>
+          <p class="row-actions"><a href="list-material.html">Edit</a> <button type="button" class="link-btn">Hapus</button></p>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="sw2" checked>
+          <label for="sw2"><span class="sr-only">Status Booth Display tersedia</span></label>
+        </div>
+      </li>
+
+      <li class="listing-item">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="listing-info">
+          <h3>Meja &amp; Kursi Set</h3>
+          <p class="status"><span class="s-on">Tersedia</span><span class="s-off">Tidak tersedia</span></p>
+          <p class="row-actions"><a href="list-material.html">Edit</a> <button type="button" class="link-btn">Hapus</button></p>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="sw3">
+          <label for="sw3"><span class="sr-only">Status Meja dan Kursi Set tersedia</span></label>
+        </div>
+      </li>
+
+      <li class="listing-item">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="listing-info">
+          <h3>Dekorasi Lampu</h3>
+          <p class="status"><span class="s-on">Tersedia</span><span class="s-off">Tidak tersedia</span></p>
+          <p class="row-actions"><a href="list-material.html">Edit</a> <button type="button" class="link-btn">Hapus</button></p>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="sw4" checked>
+          <label for="sw4"><span class="sr-only">Status Dekorasi Lampu tersedia</span></label>
+        </div>
+      </li>
+
+      <li class="listing-item">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="listing-info">
+          <h3>Sound System</h3>
+          <p class="status"><span class="s-on">Tersedia</span><span class="s-off">Tidak tersedia</span></p>
+          <p class="row-actions"><a href="list-material.html">Edit</a> <button type="button" class="link-btn">Hapus</button></p>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="sw5">
+          <label for="sw5"><span class="sr-only">Status Sound System tersedia</span></label>
+        </div>
+      </li>
+    </ul>
+
+    <aside class="alert alert-note">
+      <strong>Catatan prototipe</strong>
+      <p>Status hanya tampilan di browser dan akan kembali seperti semula saat halaman dimuat ulang.</p>
+    </aside>
+
+    <p><a class="btn btn-primary" href="list-material.html">+ Tambah material baru</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ReEvent &mdash; Reuse Today, Create Tomorrow.</p>
+  </footer>
+</body>
+</html>

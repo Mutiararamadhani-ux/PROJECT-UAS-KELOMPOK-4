@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>List Your Material | ReEvent</title>
+  <meta name="description" content="Tawarkan perlengkapan event yang tidak terpakai melalui ReEvent.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">R</span> ReEvent</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="list-material.html" aria-current="page">List</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="konten" class="container container-narrow">
+    <h1>List Your Material</h1>
+    <p class="lead">Tawarkan perlengkapan event Anda yang sudah tidak terpakai.</p>
+
+    <!-- Konfirmasi: tampil otomatis lewat CSS :target setelah form valid dikirim -->
+    <section id="konfirmasi" class="alert alert-success" role="status" aria-labelledby="judul-konfirmasi">
+      <h2 id="judul-konfirmasi">Pengajuan diterima</h2>
+      <p>Terima kasih! Data material Anda sudah terkirim. Ini adalah prototipe, jadi data belum benar-benar tampil di katalog.</p>
+      <p><a href="manage.html">Lihat daftar saya</a> &middot; <a href="explore.html">Kembali ke katalog</a></p>
+    </section>
+
+    <form class="card form" action="list-material.html#konfirmasi" method="get">
+
+      <div class="field">
+        <label for="nama-material">Nama material <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="nama-material" name="nama_material" placeholder="Contoh: Backdrop 3x4 m" required minlength="3" maxlength="80">
+      </div>
+
+      <div class="field">
+        <label for="kategori">Kategori <span class="req" aria-hidden="true">*</span></label>
+        <select id="kategori" name="kategori" required>
+          <option value="" selected disabled>Pilih kategori</option>
+          <option>Backdrop &amp; Signage</option>
+          <option>Booth &amp; Display</option>
+          <option>Furniture</option>
+          <option>Decoration</option>
+          <option>Technical Equipment</option>
+          <option>Event Supplies</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="kondisi">Kondisi <span class="req" aria-hidden="true">*</span></label>
+        <select id="kondisi" name="kondisi" required>
+          <option value="" selected disabled>Pilih kondisi</option>
+          <option>Baik</option>
+          <option>Cukup baik</option>
+          <option>Perlu perbaikan ringan</option>
+        </select>
+        <p class="hint">Status kondisi berdasarkan pengakuan pemilik, belum diverifikasi tim ReEvent.</p>
+      </div>
+
+      <div class="field">
+        <label for="lokasi">Lokasi <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="lokasi" name="lokasi" placeholder="Contoh: Jakarta" required maxlength="60">
+      </div>
+
+      <div class="field">
+        <label for="nama-pemilik">Nama pemilik <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="nama-pemilik" name="nama_pemilik" placeholder="Nama Anda" autocomplete="name" required maxlength="60">
+      </div>
+
+      <div class="field">
+        <label for="email">Email kontak <span class="req" aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+      </div>
+
+      <fieldset class="field">
+        <legend>Model pemanfaatan <span class="req" aria-hidden="true">*</span></legend>
+        <div class="segmented">
+          <input type="radio" id="model-rent" name="model" value="Rent" required checked>
+          <label for="model-rent">Rent</label>
+          <input type="radio" id="model-free" name="model" value="Free">
+          <label for="model-free">Free</label>
+          <input type="radio" id="model-reuse" name="model" value="Reuse">
+          <label for="model-reuse">Reuse</label>
+        </div>
+        <p class="hint">Rent: disewakan. Free: diberikan gratis. Reuse: dimanfaatkan sesuai kesepakatan.</p>
+      </fieldset>
+
+      <div class="field">
+        <label for="deskripsi">Deskripsi <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="deskripsi" name="deskripsi" rows="5" placeholder="Jelaskan kondisi dan ukuran barang..." required minlength="20" maxlength="500"></textarea>
+        <p class="hint">Minimal 20 karakter.</p>
+      </div>
+
+      <div class="check">
+        <input type="checkbox" id="setuju" name="setuju" required>
+        <label for="setuju">Saya menyatakan informasi di atas benar dan memahami bahwa transaksi dilakukan langsung dengan pencari di luar website.</label>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-primary">Submit Material</button>
+        <button type="reset" class="btn btn-outline">Batal</button>
+        <a class="btn btn-ghost" href="explore.html">Preview katalog</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ReEvent &mdash; Reuse Today, Create Tomorrow.</p>
+  </footer>
+</body>
+</html>
