@@ -1,130 +1,265 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Detail Material – ReEvent</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReEvent</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="ReEvent beranda">
-        <span class="brand-mark">R</span>
-        <span class="brand-text"><strong>ReEvent</strong><small>Reuse today, create tomorrow</small></span>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="ReEvent beranda">
+        <span class="logo-mark">R</span>
+        <span class="logo-text"><strong>ReEvent</strong><small>REUSE TODAY, CREATE TOMORROW</small></span>
       </a>
-      <nav class="main-nav" aria-label="Navigasi utama">
-        <a href="index.html">Home</a>
-        <a href="explore.html" class="active">Explore Materials</a>
-        <a href="how-it-works.html">How It Works</a>
-        <a href="about.html">About Us</a>
-        <a href="manage.html">Manage</a>
-        <a href="list-material.html" class="btn btn-primary btn-sm">List an Item</a>
-      </nav>
+      <input type="checkbox" id="nav-check" class="nav-check">
+      <label for="nav-check" class="nav-toggle" aria-label="Buka menu">☰</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Materials</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="manage.html">Manage</a></li>
+      </ul>
+      <a href="list-material.html" class="btn btn-primary nav-cta">List an Item</a>
     </div>
   </header>
 
-  <main class="container page">
+  <main class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a> / <a href="explore.html">Explore Materials</a> / Backdrop &amp; Signage
+      <a href="index.html">Home</a> / <a href="explore (1).html">Kembali ke Explore</a> / Detail
     </nav>
 
-    <div class="detail">
-      <div class="gallery">
-        <div class="photo photo-main"><span>Material photo – Backdrop</span></div>
-        <div class="thumbs">
-          <div class="photo"></div>
-          <div class="photo"></div>
-          <div class="photo"></div>
-          <div class="photo"></div>
-        </div>
-      </div>
+    <!-- Hanya satu .detail yang tampil: yang id-nya sama dengan bagian setelah # di URL (detail.html#m1) -->
 
-      <div class="info">
+    <article class="detail" id="m1">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Rent">Rent</span>
         <h1>Backdrop 3×4 m</h1>
-        <p class="cat">Kategori: Backdrop &amp; Signage</p>
-        <div class="badges">
-          <span class="badge">Rent</span>
-          <span class="badge">Kondisi: Baik</span>
-        </div>
-
-        <h2>Deskripsi</h2>
-        <p class="desc">Backdrop kain ukuran 3×4 m beserta rangka besi. Cocok untuk panggung seminar, photo booth, dan acara kampus.</p>
-
-        <h2>Spesifikasi</h2>
+        <p class="detail-cat">Backdrop &amp; Signage</p>
+        <p class="detail-price">Rp150.000 / hari</p>
+        <p class="detail-desc">Backdrop kain 3×4 meter lengkap dengan rangka besi. Bekas seminar, masih bersih dan siap pakai untuk acara kampus atau komunitas.</p>
         <table class="specs">
-          <tbody>
-            <tr><th>Ukuran</th><td>300 × 400 cm</td></tr>
-            <tr><th>Lokasi</th><td>Jakarta Selatan</td></tr>
-            <tr><th>Pemilik</th><td>Nama Pemilik</td></tr>
-            <tr><th>Area pengambilan</th><td>Jakarta &amp; sekitarnya</td></tr>
-          </tbody>
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>2 unit</td></tr>
+          <tr><th>Lokasi</th><td>Jakarta Selatan</td></tr>
+          <tr><th>Tipe</th><td>Rent</td></tr>
         </table>
-
-        <div class="actions">
-          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Tanya%20material%3A%20Backdrop%203x4%20m">Contact Owner</a>
-          <a class="btn btn-outline" href="manage.html">Save</a>
-        </div>
-
-        <div class="note">
-          <strong>Catatan verifikasi</strong>
-          Kondisi barang belum diperiksa langsung oleh tim.
+        <div class="owner-box"><div class="avatar">P</div><div><small>Dimiliki oleh</small><strong>Panitia Seminar Nasional</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Backdrop%203%C3%974%20m">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
         </div>
       </div>
+    </article>
+
+    <article class="detail" id="m2">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Reuse">Reuse</span>
+        <h1>Booth Display</h1>
+        <p class="detail-cat">Booth &amp; Display</p>
+        <p class="detail-price">Gratis (tukar / reuse)</p>
+        <p class="detail-desc">Booth pameran knock-down ukuran 2×2 meter. Mudah dibongkar pasang, cocok untuk bazar dan pameran kampus.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>3 unit</td></tr>
+          <tr><th>Lokasi</th><td>Depok</td></tr>
+          <tr><th>Tipe</th><td>Reuse</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">B</div><div><small>Dimiliki oleh</small><strong>BEM Fakultas Teknik</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Booth%20Display">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="detail" id="m3">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Free">Free</span>
+        <h1>Meja &amp; Kursi Set</h1>
+        <p class="detail-cat">Furniture</p>
+        <p class="detail-price">Gratis</p>
+        <p class="detail-desc">Satu set meja lipat dan kursi plastik sisa acara. Ada sedikit goresan tetapi kuat dan masih sangat layak dipakai.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Cukup baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>10 unit</td></tr>
+          <tr><th>Lokasi</th><td>Bekasi</td></tr>
+          <tr><th>Tipe</th><td>Free</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">K</div><div><small>Dimiliki oleh</small><strong>Komunitas Mahasiswa Kreatif</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Meja%20%26%20Kursi%20Set">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="detail" id="m4">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Rent">Rent</span>
+        <h1>Dekorasi Lampu</h1>
+        <p class="detail-cat">Decoration</p>
+        <p class="detail-price">Rp75.000 / hari</p>
+        <p class="detail-desc">Rangkaian lampu hias warm white sepanjang 10 meter per set. Cocok untuk dekorasi panggung, booth, atau area santai.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>5 unit</td></tr>
+          <tr><th>Lokasi</th><td>Jakarta Barat</td></tr>
+          <tr><th>Tipe</th><td>Rent</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">E</div><div><small>Dimiliki oleh</small><strong>Event Organizer Lokal</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Dekorasi%20Lampu">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="detail" id="m5">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Reuse">Reuse</span>
+        <h1>Sound System</h1>
+        <p class="detail-cat">Technical Equipment</p>
+        <p class="detail-price">Gratis (tukar / reuse)</p>
+        <p class="detail-desc">Sound system portable 2 speaker aktif + 1 mixer kecil. Cocok untuk acara indoor kapasitas hingga 100 orang.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>1 unit</td></tr>
+          <tr><th>Lokasi</th><td>Tangerang</td></tr>
+          <tr><th>Tipe</th><td>Reuse</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">U</div><div><small>Dimiliki oleh</small><strong>UKM Musik Kampus</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Sound%20System">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="detail" id="m6">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Free">Free</span>
+        <h1>Event Supplies Kit</h1>
+        <p class="detail-cat">Event Supplies</p>
+        <p class="detail-price">Gratis</p>
+        <p class="detail-desc">Paket perlengkapan acara: name tag holder, lanyard, tali pembatas, dan alat tulis. Sisa acara yang belum terpakai.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>4 paket</td></tr>
+          <tr><th>Lokasi</th><td>Bogor</td></tr>
+          <tr><th>Tipe</th><td>Free</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">P</div><div><small>Dimiliki oleh</small><strong>Panitia Dies Natalis</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Event%20Supplies%20Kit">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="detail" id="m7">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Reuse">Reuse</span>
+        <h1>Signage A Board</h1>
+        <p class="detail-cat">Backdrop &amp; Signage</p>
+        <p class="detail-price">Gratis (tukar / reuse)</p>
+        <p class="detail-desc">Standing sign A-board dua sisi dengan bingkai aluminium. Panel bisa diganti dengan poster sendiri.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>6 unit</td></tr>
+          <tr><th>Lokasi</th><td>Jakarta Pusat</td></tr>
+          <tr><th>Tipe</th><td>Reuse</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">H</div><div><small>Dimiliki oleh</small><strong>Himpunan Mahasiswa Desain</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Signage%20A%20Board">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="detail" id="m8">
+      <div class="photo-ph"><span>MATERIAL PHOTO</span></div>
+      <div class="detail-info">
+        <span class="badge badge-Rent">Rent</span>
+        <h1>Sofa Modular</h1>
+        <p class="detail-cat">Furniture</p>
+        <p class="detail-price">Rp200.000 / hari</p>
+        <p class="detail-desc">Sofa modular warna netral yang bisa disusun sesuai kebutuhan. Cocok untuk area VIP atau lounge acara.</p>
+        <table class="specs">
+          <tr><th>Kondisi</th><td>Baik</td></tr>
+          <tr><th>Jumlah tersedia</th><td>3 unit</td></tr>
+          <tr><th>Lokasi</th><td>Jakarta Selatan</td></tr>
+          <tr><th>Tipe</th><td>Rent</td></tr>
+        </table>
+        <div class="owner-box"><div class="avatar">S</div><div><small>Dimiliki oleh</small><strong>Studio Event Kita</strong></div></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="mailto:hello@reevent.id?subject=Minat%3A%20Sofa%20Modular">Hubungi Pemilik</a>
+          <a class="btn btn-outline" href="explore.html">← Kembali</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Tampil hanya kalau URL tidak menunjuk ke material (mis. detail.html dibuka langsung) -->
+    <div class="notice">
+      <h2>Pilih material dulu</h2>
+      <p>Buka salah satu material dari halaman Explore untuk melihat detailnya.</p>
+      <a class="btn btn-primary" href="explore.html">Ke Explore Materials</a>
     </div>
-
-    <section class="similar">
-      <h2>Material serupa</h2>
-      <p class="muted">Rekomendasi lain dari kategori yang sama.</p>
-      <div class="grid grid-3">
-        <article class="card" data-model="Reuse">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Signage A Board</h3>
-            <p class="card-cat">Backdrop &amp; Signage</p>
-          </div>
-          <div class="card-foot">
-            <span class="badge">Reuse</span>
-            <a class="btn" href="detail.html">Details</a>
-          </div>
-        </article>
-        <article class="card" data-model="Rent">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Booth Display</h3>
-            <p class="card-cat">Booth &amp; Display</p>
-          </div>
-          <div class="card-foot">
-            <span class="badge">Rent</span>
-            <a class="btn" href="detail.html">Details</a>
-          </div>
-        </article>
-        <article class="card" data-model="Free">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Dekorasi Lampu</h3>
-            <p class="card-cat">Decoration</p>
-          </div>
-          <div class="card-foot">
-            <span class="badge">Free</span>
-            <a class="btn" href="detail.html">Details</a>
-          </div>
-        </article>
-      </div>
-    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div><h4>About ReEvent</h4><ul><li><a href="about.html">Our story</a></li><li><a href="about.html">The team</a></li><li><a href="about.html">SDG 12</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="explore.html">Categories</a></li><li><a href="explore.html">Rent / Free / Reuse</a></li></ul></div>
-      <div><h4>For Owners</h4><ul><li><a href="list-material.html">List material</a></li><li><a href="manage.html">Manage listings</a></li><li><a href="about.html">Contact</a></li></ul></div>
-      <div><h4>Get in touch</h4><ul><li>hello@reevent.id</li><li>Instagram</li><li>LinkedIn</li></ul></div>
-    </div>
-    <div class="container footer-bottom">
-      <span>© 2026 ReEvent · Kelompok 4 MICE 3C</span>
-      <span>Give Event Materials a Second Life</span>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>About ReEvent</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">The team</a></li>
+            <li><a href="about.html">SDG 12</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="explore.html">Categories</a></li>
+            <li><a href="explore.html">Rent / Free / Reuse</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="list-material.html">List material</a></li>
+            <li><a href="manage.html">Manage listings</a></li>
+            <li><a href="about.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li>hello@reevent.id</li>
+            <li>Instagram</li>
+            <li>LinkedIn</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ReEvent · Kelompok 4 MKCE 2C</span>
+        <span>Give Event Materials a Second Life</span>
+      </div>
     </div>
   </footer>
 

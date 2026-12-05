@@ -2,168 +2,211 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Explore Materials – ReEvent</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
+  <meta name="description" content="Temukan perlengkapan acara yang masih layak pakai di ReEvent.">
+  <link rel="stylesheet" href="style.css">
 <body>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="ReEvent beranda">
-        <span class="brand-mark">R</span>
-        <span class="brand-text"><strong>ReEvent</strong><small>Reuse today, create tomorrow</small></span>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="ReEvent beranda">
+        <span class="logo-mark">R</span>
+        <span class="logo-text"><strong>ReEvent</strong><small>REUSE TODAY, CREATE TOMORROW</small></span>
       </a>
-      <nav class="main-nav" aria-label="Navigasi utama">
-        <a href="index.html">Home</a>
-        <a href="explore.html" class="active">Explore Materials</a>
-        <a href="how-it-works.html">How It Works</a>
-        <a href="about.html">About Us</a>
-        <a href="manage.html">Manage</a>
-        <a href="list-material.html" class="btn btn-primary btn-sm">List an Item</a>
-      </nav>
+      <input type="checkbox" id="nav-check" class="nav-check">
+      <label for="nav-check" class="nav-toggle" aria-label="Buka menu">☰</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="detail.html">Detail</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="manage.html">Manage</a></li>
+      </ul>
+      <a href="list-material.html" class="btn btn-primary nav-cta">List an Item</a>
     </div>
   </header>
 
-  <main class="container page">
-    <div class="page-head">
+  <main class="container">
+    <section class="page-head">
       <h1>Explore Materials</h1>
-      <p class="muted">Cari perlengkapan event yang bisa disewa, diambil gratis, atau dipakai ulang.</p>
+      <p>Pilih kategori dan tipe untuk menemukan perlengkapan acara yang masih layak pakai.</p>
+    </section>
+
+    <!-- Radio filter (tersembunyi). Harus berada SEBELUM .filter-group dan .results -->
+    <input type="radio" name="kategori" id="c-all" class="filter" checked>
+    <input type="radio" name="kategori" id="c-backdrop" class="filter">
+    <input type="radio" name="kategori" id="c-booth" class="filter">
+    <input type="radio" name="kategori" id="c-furniture" class="filter">
+    <input type="radio" name="kategori" id="c-decor" class="filter">
+    <input type="radio" name="kategori" id="c-tech" class="filter">
+    <input type="radio" name="kategori" id="c-supplies" class="filter">
+
+    <input type="radio" name="tipe" id="t-all" class="filter" checked>
+    <input type="radio" name="tipe" id="t-rent" class="filter">
+    <input type="radio" name="tipe" id="t-reuse" class="filter">
+    <input type="radio" name="tipe" id="t-free" class="filter">
+
+    <!-- Filter kategori -->
+    <div class="filter-group">
+      <p class="filter-label">Kategori</p>
+      <div class="chips">
+        <label for="c-all" class="chip">Semua</label>
+        <label for="c-backdrop" class="chip">Backdrop &amp; Signage</label>
+        <label for="c-booth" class="chip">Booth &amp; Display</label>
+        <label for="c-furniture" class="chip">Furniture</label>
+        <label for="c-decor" class="chip">Decoration</label>
+        <label for="c-tech" class="chip">Technical Equipment</label>
+        <label for="c-supplies" class="chip">Event Supplies</label>
+      </div>
     </div>
 
-    <form class="search-bar" action="explore.html" role="search">
-      <label class="sr-only" for="searchInput">Cari material</label>
-      <input type="search" id="searchInput" name="q" placeholder="Cari material, mis. backdrop, booth, lampu">
-      <button type="submit" class="btn btn-primary">Cari</button>
-    </form>
-
-    <div class="chips chips-category" aria-label="Kategori">
-        <a class="chip" href="explore.html">Semua</a>
-        <a class="chip" href="explore.html">Backdrop &amp; Signage</a>
-        <a class="chip" href="explore.html">Booth &amp; Display</a>
-        <a class="chip" href="explore.html">Decoration</a>
-        <a class="chip" href="explore.html">Lighting</a>
-        <a class="chip" href="explore.html">Event Supplies</a>
+    <!-- Filter tipe -->
+    <div class="filter-group">
+      <p class="filter-label">Tipe</p>
+      <div class="chips">
+        <label for="t-all" class="chip">Semua</label>
+        <label for="t-rent" class="chip">Rent</label>
+        <label for="t-reuse" class="chip">Reuse</label>
+        <label for="t-free" class="chip">Free</label>
+      </div>
     </div>
 
-    <!-- .catalog membungkus filter + kartu supaya filter CSS bisa bekerja -->
-    <div class="catalog">
-      <div class="chips" role="radiogroup" aria-label="Model pemanfaatan">
-        <input class="filter-radio" type="radio" name="model" id="f-all" checked>
-        <label class="chip" for="f-all">Semua model</label>
-        <input class="filter-radio" type="radio" name="model" id="f-rent">
-        <label class="chip" for="f-rent">Rent</label>
-        <input class="filter-radio" type="radio" name="model" id="f-free">
-        <label class="chip" for="f-free">Free</label>
-        <input class="filter-radio" type="radio" name="model" id="f-reuse">
-        <label class="chip" for="f-reuse">Reuse</label>
+    <!-- HASIL -->
+    <div class="results">
+      <!-- bar ini ditaruh di atas lewat CSS (order), jumlahnya dihitung otomatis oleh CSS -->
+      <div class="result-bar">
+        <span class="result-count"></span>
+        <span class="result-hint">Hasil 0? Pilih "Semua" untuk reset filter.</span>
       </div>
 
-      <div class="result-bar"><span>Urutan: Relevansi</span></div>
+      <section class="grid">
 
-      <section class="grid" aria-label="Daftar material">
-        <article class="card" data-model="Rent">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Backdrop 3×4 m</h3>
-            <p class="card-cat">Backdrop &amp; Signage</p>
-          </div>
+        <article class="card cat-backdrop type-rent">
+          <a href="detail.html#m1"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Backdrop 3×4 m</h3>
+          <p class="cat">Backdrop &amp; Signage</p>
           <div class="card-foot">
-            <span class="badge">Rent</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Rent">Rent</span>
+            <a class="btn-details" href="detail.html#m1">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Reuse">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Signage A Board</h3>
-            <p class="card-cat">Backdrop &amp; Signage</p>
-          </div>
+
+        <article class="card cat-booth type-reuse">
+          <a href="detail.html#m2"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Booth Display</h3>
+          <p class="cat">Booth &amp; Display</p>
           <div class="card-foot">
-            <span class="badge">Reuse</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Reuse">Reuse</span>
+            <a class="btn-details" href="detail.html#m2">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Rent">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Booth Display</h3>
-            <p class="card-cat">Booth &amp; Display</p>
-          </div>
+
+        <article class="card cat-furniture type-free">
+          <a href="detail.html#m3"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Meja &amp; Kursi Set</h3>
+          <p class="cat">Furniture</p>
           <div class="card-foot">
-            <span class="badge">Rent</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Free">Free</span>
+            <a class="btn-details" href="detail.html#m3">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Free">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Dekorasi Lampu</h3>
-            <p class="card-cat">Decoration</p>
-          </div>
+
+        <article class="card cat-decor type-rent">
+          <a href="detail.html#m4"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Dekorasi Lampu</h3>
+          <p class="cat">Decoration</p>
           <div class="card-foot">
-            <span class="badge">Free</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Rent">Rent</span>
+            <a class="btn-details" href="detail.html#m4">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Rent">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Lampu Sorot LED</h3>
-            <p class="card-cat">Lighting</p>
-          </div>
+
+        <article class="card cat-tech type-reuse">
+          <a href="detail.html#m5"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Sound System</h3>
+          <p class="cat">Technical Equipment</p>
           <div class="card-foot">
-            <span class="badge">Rent</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Reuse">Reuse</span>
+            <a class="btn-details" href="detail.html#m5">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Reuse">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Meja Registrasi Lipat</h3>
-            <p class="card-cat">Event Supplies</p>
-          </div>
+
+        <article class="card cat-supplies type-free">
+          <a href="detail.html#m6"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Event Supplies Kit</h3>
+          <p class="cat">Event Supplies</p>
           <div class="card-foot">
-            <span class="badge">Reuse</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Free">Free</span>
+            <a class="btn-details" href="detail.html#m6">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Free">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Standing Banner Roll-up</h3>
-            <p class="card-cat">Backdrop &amp; Signage</p>
-          </div>
+
+        <article class="card cat-backdrop type-reuse">
+          <a href="detail.html#m7"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Signage A Board</h3>
+          <p class="cat">Backdrop &amp; Signage</p>
           <div class="card-foot">
-            <span class="badge">Free</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Reuse">Reuse</span>
+            <a class="btn-details" href="detail.html#m7">Details →</a>
           </div>
         </article>
-        <article class="card" data-model="Reuse">
-          <div class="photo"><span>Material photo</span></div>
-          <div class="card-body">
-            <h3 class="card-title">Panel Display Modular</h3>
-            <p class="card-cat">Booth &amp; Display</p>
-          </div>
+
+        <article class="card cat-furniture type-rent">
+          <a href="detail.html#m8"><div class="photo-ph"><span>MATERIAL PHOTO</span></div></a>
+          <h3>Sofa Modular</h3>
+          <p class="cat">Furniture</p>
           <div class="card-foot">
-            <span class="badge">Reuse</span>
-            <a class="btn" href="detail.html">Details</a>
+            <span class="badge badge-Rent">Rent</span>
+            <a class="btn-details" href="detail.html#m8">Details →</a>
           </div>
         </article>
+
       </section>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div><h4>About ReEvent</h4><ul><li><a href="about.html">Our story</a></li><li><a href="about.html">The team</a></li><li><a href="about.html">SDG 12</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="explore.html">Categories</a></li><li><a href="explore.html">Rent / Free / Reuse</a></li></ul></div>
-      <div><h4>For Owners</h4><ul><li><a href="list-material.html">List material</a></li><li><a href="manage.html">Manage listings</a></li><li><a href="about.html">Contact</a></li></ul></div>
-      <div><h4>Get in touch</h4><ul><li>hello@reevent.id</li><li>Instagram</li><li>LinkedIn</li></ul></div>
-    </div>
-    <div class="container footer-bottom">
-      <span>© 2026 ReEvent · Kelompok 4 MICE 3C</span>
-      <span>Give Event Materials a Second Life</span>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>About ReEvent</h4>
+          <ul>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html">The team</a></li>
+            <li><a href="about.html">SDG 12</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="explore.html">Categories</a></li>
+            <li><a href="explore.html">Rent / Free / Reuse</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="list-material.html">List material</a></li>
+            <li><a href="manage.html">Manage listings</a></li>
+            <li><a href="about.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li>hello@reevent.id</li>
+            <li>Instagram</li>
+            <li>LinkedIn</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ReEvent · Kelompok 4 MKCE 2C</span>
+        <span>Give Event Materials a Second Life</span>
+      </div>
     </div>
   </footer>
 
