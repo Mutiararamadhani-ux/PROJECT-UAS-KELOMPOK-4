@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Materials, ReEvent</title>
+  <meta name="description" content="Katalog perlengkapan acara yang masih layak pakai di ReEvent.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icons/logo.png" alt="Logo ReEvent" class="brand-mark">
+        <span class="brand-text"><strong>ReEvent</strong><small>REUSE TODAY, CREATE TOMORROW</small></span>
+      </a>
+      <details class="mobile-menu">
+        <summary aria-label="Buka menu">Menu</summary>
+        <nav aria-label="Navigasi mobile">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore Materials</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="about.html">About Us</a>
+          <a href="manage.html">Manage</a>
+          <a href="list-material.html">List an Item</a>
+        </nav>
+      </details>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html">Home</a>
+        <a href="explore.html" aria-current="page">Explore Materials</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="about.html">About Us</a>
+        <a href="manage.html">Manage</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="list-material.html">List an Item</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-head">
+      <h1>Explore Materials</h1>
+      <p>Cari, filter, dan temukan perlengkapan acara yang masih layak pakai.</p>
+    </div>
+
+    <div class="container catalog-app">
+      <input class="filter-input" type="radio" name="category" id="cat-all" checked>
+      <input class="filter-input" type="radio" name="category" id="cat-backdrop">
+      <input class="filter-input" type="radio" name="category" id="cat-booth">
+      <input class="filter-input" type="radio" name="category" id="cat-furniture">
+      <input class="filter-input" type="radio" name="category" id="cat-decoration">
+      <input class="filter-input" type="radio" name="category" id="cat-technical">
+      <input class="filter-input" type="radio" name="category" id="cat-supplies">
+      <input class="filter-input" type="radio" name="model" id="model-all" checked>
+      <input class="filter-input" type="radio" name="model" id="model-rent">
+      <input class="filter-input" type="radio" name="model" id="model-free">
+      <input class="filter-input" type="radio" name="model" id="model-reuse">
+
+      <div class="search-row">
+        <input class="search-box" type="search" placeholder="Cari material, kategori, atau lokasi..." aria-label="Cari material">
+        <select class="select-box" aria-label="Urutkan">
+          <option>Urutkan: Relevansi</option>
+          <option>Nama material</option>
+          <option>Lokasi</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <strong>Kategori</strong>
+        <label for="cat-all">Semua</label>
+        <label for="cat-backdrop">Backdrop &amp; Signage</label>
+        <label for="cat-booth">Booth &amp; Display</label>
+        <label for="cat-furniture">Furniture</label>
+        <label for="cat-decoration">Decoration</label>
+        <label for="cat-technical">Technical Equipment</label>
+        <label for="cat-supplies">Event Supplies</label>
+      </div>
+      <div class="filter-group">
+        <strong>Model</strong>
+        <label for="model-all">Semua</label>
+        <label for="model-rent">Rent</label>
+        <label for="model-free">Free</label>
+        <label for="model-reuse">Reuse</label>
+      </div>
+
+      <div class="result-meta">
+        <span>Menampilkan 8 material</span>
+        <span>Pilih kategori dan model untuk menyaring katalog</span>
+      </div>
+
+      <div class="catalog-grid">
+        <article class="card material-card" data-category="Backdrop &amp; Signage" data-model="Rent">
+          <div><img src="assets/images/backdrop 3x4.jpg" alt="Foto Backdrop 3x4 m"></div>
+          <div class="material-card-body">
+            <h3>Backdrop 3x4 m</h3>
+            <p class="meta">Backdrop &amp; Signage · Jakarta Selatan</p>
+            <p><span class="pill">Rent</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Booth &amp; Display" data-model="Reuse">
+          <div><img src="assets/images/booth display.jpg" alt="Foto Booth Display"></div>
+          <div class="material-card-body">
+            <h3>Booth Display</h3>
+            <p class="meta">Booth &amp; Display · Bandung</p>
+            <p><span class="pill">Reuse</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Furniture" data-model="Free">
+          <div><img src="assets/images/set meja dan kursi.jpg" alt="Foto Meja dan Kursi Set"></div>
+          <div class="material-card-body">
+            <h3>Meja &amp; Kursi Set</h3>
+            <p class="meta">Furniture · Depok</p>
+            <p><span class="pill">Free</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Decoration" data-model="Rent">
+          <div><img src="assets/images/lighting event.jpg" alt="Foto Dekorasi Lampu"></div>
+          <div class="material-card-body">
+            <h3>Dekorasi Lampu</h3>
+            <p class="meta">Decoration · Jakarta Pusat</p>
+            <p><span class="pill">Rent</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Technical Equipment" data-model="Reuse">
+          <div><img src="assets/images/sound system.jpg" alt="Foto Sound System"></div>
+          <div class="material-card-body">
+            <h3>Sound System</h3>
+            <p class="meta">Technical Equipment · Tangerang</p>
+            <p><span class="pill">Reuse</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Event Supplies" data-model="Free">
+          <div><img src="assets/images/event kit.png" alt="Foto Event Supplies Kit"></div>
+          <div class="material-card-body">
+            <h3>Event Supplies Kit</h3>
+            <p class="meta">Event Supplies · Bekasi</p>
+            <p><span class="pill">Free</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Backdrop &amp; Signage" data-model="Reuse">
+          <div><img src="assets/images/signage.jpg" alt="Foto Signage A Board"></div>
+          <div class="material-card-body">
+            <h3>Signage A Board</h3>
+            <p class="meta">Backdrop &amp; Signage · Jakarta Barat</p>
+            <p><span class="pill">Reuse</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+        <article class="card material-card" data-category="Furniture" data-model="Rent">
+          <div><img src="assets/images/sofa modular.jpg" alt="Foto Sofa Modular"></div>
+          <div class="material-card-body">
+            <h3>Sofa Modular</h3>
+            <p class="meta">Furniture · Jakarta Selatan</p>
+            <p><span class="pill">Rent</span></p>
+            <p><a class="link" href="detail.html">Details →</a></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="pagination" aria-label="Halaman katalog">
+        <span class="current">1</span>
+        <a href="explore.html">2</a>
+        <a href="explore.html">3</a>
+        <a href="explore.html">→</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>About ReEvent</h3><a href="about.html">Our story</a><a href="about.html">The team</a><a href="about.html">SDG 12</a></div>
+      <div><h3>Explore</h3><a href="explore.html">Categories</a><a href="explore.html">Rent Free Reuse</a></div>
+      <div><h3>For Owners</h3><a href="list-material.html">List material</a><a href="manage.html">Manage listings</a></div>
+      <div><h3>Get in touch</h3><a href="mailto:hello@reevent.id">hello@reevent.id</a><span>Instagram</span><span>LinkedIn</span></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 ReEvent, Kelompok 4 MICE 3C</p><p>Give Event Materials a Second Life.</p></div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Navigasi bawah mobile">
+    <a href="index.html">Home</a><a href="explore.html">Explore</a><a href="list-material.html">List</a><a href="about.html">About</a>
+  </nav>
+</body>
+</html>
